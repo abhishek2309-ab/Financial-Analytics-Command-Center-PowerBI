@@ -1,4 +1,4 @@
-<img width="1311" height="737" alt="image" src="https://github.com/user-attachments/assets/444aa200-bcd5-44fe-bc34-b1ce77cae3ec" /># 💎 Financial Analytics Command Center
+ 💎 Financial Analytics Command Center
 
 <p align="center">
 
