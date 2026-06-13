@@ -12,9 +12,19 @@ A premium glassmorphism-inspired Power BI Financial Analytics Dashboard designed
 
 ---
 
-## 🌟 Dashboard Preview
+## 🖼️ Dashboard 
 
-<img src="Images/Dashboard_Overview.png" width="100%">
+### 💎 Executive Dashboard
+
+<img width="1315" height="737" alt="image" src="https://github.com/user-attachments/assets/f6bc104d-cdfe-450a-8392-e14159ad113b" />
+
+### 📊 Financial Performance
+
+<img width="1318" height="731" alt="image" src="https://github.com/user-attachments/assets/1a234f46-4dd5-4d86-a433-1f3759ba3bd5" />
+
+### 💰 Cash Flow Analytics
+
+<img width="1311" height="737" alt="image" src="https://github.com/user-attachments/assets/bb5a15c2-e250-43e0-b5c2-b99dcba9fddb" />
 
 ---
 
@@ -141,22 +151,6 @@ This dashboard helps stakeholders:
 ✔ Department-wise budget performance
 
 ✔ Cash flow sustainability monitoring
-
----
-
-## 🖼️ Dashboard Screenshots
-
-### 💎 Executive Dashboard
-
-<img width="1315" height="737" alt="image" src="https://github.com/user-attachments/assets/f6bc104d-cdfe-450a-8392-e14159ad113b" />
-
-### 📊 Financial Performance
-
-<img width="1318" height="731" alt="image" src="https://github.com/user-attachments/assets/1a234f46-4dd5-4d86-a433-1f3759ba3bd5" />
-
-### 💰 Cash Flow Analytics
-
-<img width="1311" height="737" alt="image" src="https://github.com/user-attachments/assets/bb5a15c2-e250-43e0-b5c2-b99dcba9fddb" />
 
 ---
 
